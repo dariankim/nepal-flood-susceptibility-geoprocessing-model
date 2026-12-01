@@ -30,6 +30,8 @@ To run the geoproessing model, the model requires the region of interest vector 
 </p>
 <p align="center"><em> In the Rainfall Reprojection block click "Show advanced parameters", then scrolls down to "Additional command-line parameters." Inside this, you will find -ts width# height#. Replace the line width# and height# indicated in the initial geoprocessing model run error to reformat and align the raster files. (Ex: width and height to be added is 1422 815)</em></p>
 
+Note: The Nepal.tif and Nepal Normalized.tif layers in QGIS are not availible in the repsoitory. These are files not needed for the geoprocessing model as they are the result of the finished product and normalized, but are too large to fit into the GitHub repository without breaking the .tif layers. 
+
 ## Limitations
 * **Weighted Linear Combination Constraints:** Algorithm used for the weighted linear combination formula only creates a general relationship, thus weights and formula are subjective. Flood triggers are non-linear and can be bias towards certain terrains.
 * **Algorithm Format Conflicts:** Due to the bilinear algorithm used to reformat the accumulative rainfall raster file, the borders are prone to data edge distortions. This is seen when overlapping the processed normalized raster layers together.
